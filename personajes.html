@@ -1,39 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primer sitio de GOT</title>
+    <title>Personajes - Game of Thrones Fan Page</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
     <header>
-        <h1>GAME OF THRONES</h1>
+        <h1>Game of Thrones</h1>
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
-                <li><a href="capitulos.html">Capitulos</a></li>
-            </ul>
+            <a href="index.html">Inicio</a>
+            <a href="personajes.html">Personajes</a>
+            <a href="temporadas.html">Temporadas</a>
+            <a href="contacto.html">Contacto</a>
         </nav>
     </header>
-    <main>
-        <p>Estos son los personajes mas importantes de la primera temporada</p>
-        <ul>
-            <li><a href="#stark">Edard Stark</a></li>
-            <li><a href="#jon">Jon Snow</a></li>
-        </ul>
 
-        <p id="Jon">Jon Snow</p>
-        <img src="https://preview.redd.it/what-if-jon-snow-never-took-the-black-v0-iw3inkgg9wac1.jpeg?auto=webp&s=54bb1fd35d8f59d173e2045f200f4409eba8f795" alt="Jon Snow">
-        <p id="stark">Eddard Stark</p>
-        <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2017/08/ned-stark.jpg?tf=1200x1200" alt="Ned Stark">
-        <a href="https://es.wikipedia.org/wiki/Game_of_Thrones" target="_blank">Mas información sobre la serie</a>
+    <main>
+        <section id="personajes" class="section-personajes">
+            <h2>Personajes Principales</h2>
+            <div class="personajes-container">
+                <div class="personaje-card">
+                    <img src="img/tyrion.jpg" alt="Tyrion Lannister">
+                    <h3>Tyrion Lannister</h3>
+                    <p>Miembro de la Casa Lannister, conocido por su ingenio y astucia. A menudo subestimado por su tamaño, es un jugador clave en el juego de tronos.</p>
+                </div>
+                <div class="personaje-card">
+                    <img src="img/jonsnow.jpg" alt="Jon Snow">
+                    <h3>Jon Snow</h3>
+                    <p>Criado como el hijo bastardo de Ned Stark. Su sentido del honor y su destino lo llevan a la Guardia de la Noche y más allá del Muro.</p>
+                </div>
+                <div class="personaje-card">
+                    <img src="img/daenerys.jpg" alt="Daenerys Targaryen">
+                    <h3>Daenerys Targaryen</h3>
+                    <p>La última de su dinastía. Exiliada, se convierte en la Madre de Dragones y busca regresar a Poniente para reclamar el Trono de Hierro.</p>
+                </div>
+            </div>
+        </section>
     </main>
+
     <footer>
-        <div>
-            <p>Pedro Marino - 2025</p>
-        </div>
+        <p>© 2025 Game of Thrones Fan Page</p>
     </footer>
-    
+
 </body>
 </html>
